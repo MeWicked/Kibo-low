@@ -1,0 +1,6 @@
+{
+  "name": "KiboWorld 3D",
+  "description": "Juego educativo infantil 3D inclusivo con mascota interactiva, inecuaciones visuales, inglés, planetas, cuerpo humano, estudio creativo y personalización.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

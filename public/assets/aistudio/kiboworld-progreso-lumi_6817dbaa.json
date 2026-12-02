@@ -1,0 +1,66 @@
+{
+  "stars": 123,
+  "gems": 17,
+  "xp": 19,
+  "level": 2,
+  "streakDays": 0,
+  "lastClaimDate": null,
+  "claimedDayIndexes": [],
+  "lessonsCompletedToday": 2,
+  "totalLessonsCompleted": 2,
+  "unlockedItems": [
+    "species:lumi",
+    "skin:parrot",
+    "skin:fox",
+    "skin:sky",
+    "hat:none",
+    "glasses:none",
+    "accessory:none",
+    "worldTheme:meadow",
+    "species:neko"
+  ],
+  "unlockedDifficulties": {
+    "math": [
+      "easy"
+    ],
+    "english": [
+      "easy"
+    ],
+    "planets": [
+      "easy",
+      "medium",
+      "hard"
+    ],
+    "body": [
+      "easy"
+    ],
+    "minesweeper": [
+      "easy"
+    ]
+  },
+  "customization": {
+    "name": "Lumi",
+    "species": "neko",
+    "skin": "parrot",
+    "hat": "none",
+    "glasses": "none",
+    "accessory": "none",
+    "worldTheme": "meadow"
+  },
+  "petNeeds": {
+    "happiness": 100,
+    "energy": 100,
+    "hunger": 67
+  },
+  "accessibility": {
+    "dyslexiaMode": false,
+    "autoVoice": false,
+    "calmMotion": false,
+    "highContrast": false,
+    "bilingualHints": true
+  },
+  "artworks": [],
+  "muted": false,
+  "musicVolume": 0.62,
+  "sfxVolume": 0.85
+}
